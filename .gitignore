@@ -1,0 +1,58 @@
+macOS
+
+.DS_Store
+
+Windows
+
+Thumbs.db
+
+VS Code
+
+.vscode/
+
+JetBrains IDEs
+
+.idea/
+
+Python
+
+pycache/
+*.pyc
+.venv/
+venv/
+
+Logs
+
+*.log
+
+Environment files
+
+.env
+.env.*
+
+Terraform
+
+.terraform/
+*.tfstate
+.tfstate.
+
+Generated files
+
+*.tmp
+
+Screenshots cache
+
+screenshots/cache/
+
+Jupyter
+
+.ipynb_checkpoints/
+
+Node.js
+
+node_modules/
+
+Build artifacts
+
+dist/
+build/
